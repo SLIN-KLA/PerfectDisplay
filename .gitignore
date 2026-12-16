@@ -1,0 +1,9 @@
+# Fichiers générés
+.build/
+build/
+journal.txt
+.DS_Store
+
+# Notes de travail personnelles, gardées en local
+SPEC.md
+lancer-rea.command
