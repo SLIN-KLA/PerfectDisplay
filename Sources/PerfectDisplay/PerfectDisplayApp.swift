@@ -24,7 +24,7 @@ struct Curseur: View {
                         .help(aide ?? "")
                 }
                 Spacer()
-                Text("\(Int(valeur.rounded())) %").monospacedDigit().foregroundStyle(.secondary)
+                Text(verbatim: "\(Int(valeur.rounded())) %").monospacedDigit().foregroundStyle(.secondary)
             }
             .font(.caption)
             HStack {
@@ -89,7 +89,7 @@ struct CurseurResolution: View {
                         Button {
                             ecran.appliquerResolution(favori)
                         } label: {
-                            Text("\(favori.largeur) x \(favori.hauteur)")
+                            Text(verbatim: "\(favori.largeur) x \(favori.hauteur)")
                                 .font(.caption2)
                                 .monospacedDigit()
                                 .padding(.horizontal, 7)
@@ -169,7 +169,7 @@ struct BlocEcran: View {
                                 .background(Capsule().fill(.quaternary))
                         }
                     }
-                    Text("\(ecran.type), \(ecran.largeur) x \(ecran.hauteur)")
+                    Text(verbatim: "\(ecran.type), \(ecran.largeur) x \(ecran.hauteur)")
                         .font(.caption)
                         .foregroundStyle(.secondary)
                 }

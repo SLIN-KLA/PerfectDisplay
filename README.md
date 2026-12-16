@@ -9,6 +9,10 @@
   Swift · SwiftUI · IOKit · CoreGraphics — macOS 13+, Apple Silicon
 </p>
 
+<p align="center">
+  <img src="docs/menu.png" width="300" alt="Menu de PerfectDisplay avec l'écran intégré et un écran externe">
+</p>
+
 ---
 
 ## Pourquoi
